@@ -1,0 +1,2 @@
+Flask==2.3.2
+baba-text @ git+https://github.com/mojumi-alt/baba-text.git
